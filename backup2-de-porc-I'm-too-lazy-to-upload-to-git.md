@@ -1,4 +1,5 @@
-`state("DOOMx64")
+````
+state("DOOMx64")
 {
 	// Timer restart when you exit a loading screen 
 	// (You have to press space)
@@ -267,4 +268,4 @@ reset
 	return (false);
 	//return current.mapName.StartsWith("intro") && !current.canStart && !current.mainMenu && current.start && !current.isLoading;
 }
-`
+````
